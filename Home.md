@@ -1,1 +1,4 @@
-### [QB Reference](http://www.qb64.org/wiki/Main_Page) (Only keywords without _underscore prefix)
+### [QB64 Wiki](http://www.qb64.org/wiki/Main_Page)
+_Only keywords without underscore prefix_
+* [Keyword Reference - Alphabetical](http://www.qb64.org/wiki/Keyword_Reference_-_Alphabetical#A)
+* [Keyword Reference - By usage](http://www.qb64.org/wiki/Keyword_Reference_-_By_usage)
