@@ -20,3 +20,10 @@ mount s c:\path\to\your\source\tree
 PATH=%PATH%;c:\qbasic;c:\dos;c:\batch;c:\pkzip;c:\a86;c:\pacific\bin;c:\csdpmi
 c:
 ```
+
+***
+
+### Special Keys
+- `ALT`+`ENTER`  Toggle fullscreen
+- `CTRL`+`F4`  Refresh folder listings
+- `CTRL`+`F10` Toggle mouse capture (`ALT`+`TAB` will also release mouse)
