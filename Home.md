@@ -13,3 +13,4 @@ _Only keywords without underscore prefix_
 
 * [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
 
+* [Github w/ SSH key](https://gist.github.com/xirixiz/b6b0c6f4917ce17a90e00f9b60566278)
