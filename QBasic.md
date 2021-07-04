@@ -20,3 +20,4 @@
 ### Documentation
 - [BASIC Techniques and Utilities](http://ethanwiner.com/BTU_BOOK.PDF) (book)
 - [CALL ABSOLUTE](https://unix4lyfe.org/call-absolute/)
+- [Pete's QBASIC / QuickBasic Site](http://www.petesqbsite.com/)
