@@ -18,6 +18,7 @@
 
 ***
 ### Documentation
-- [BASIC Techniques and Utilities](http://ethanwiner.com/BTU_BOOK.PDF) (book)
-- [CALL ABSOLUTE](https://unix4lyfe.org/call-absolute/)
 - [Pete's QBASIC / QuickBasic Site](http://www.petesqbsite.com/)
+- [CALL ABSOLUTE](https://unix4lyfe.org/call-absolute/)
+- [QB Assembly Language - Data Manipulation - ASMTUT3.TXT](http://www.petesqbsite.com/sections/tutorials/tuts/petter_new_asm/ASMTUT3.TXT)
+- [BASIC Techniques and Utilities](http://ethanwiner.com/BTU_BOOK.PDF) (book)
