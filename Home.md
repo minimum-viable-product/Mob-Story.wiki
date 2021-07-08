@@ -13,3 +13,4 @@ _Only keywords without underscore prefix_
 
 * [QBASIC 1.1 Help file](https://hwiegman.home.xs4all.nl/qb-man/)
 * [QBASIC HLP](https://scruss.com/qbasic_hlp/)
+* [Sprites in QBASIC - Ted Felix](http://www.tedfelix.com/qbasic/sprites.html)
