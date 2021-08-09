@@ -1,4 +1,4 @@
-* [SDL2](https://www.libsdl.org/download-2.0.php)  
+* [SDL2](https://www.libsdl.org/download-2.0.php) [[API by Category](http://wiki.libsdl.org/APIByCategory)]  
 * [SDL2_image](https://www.libsdl.org/projects/SDL_image/)  
 * [SDL2_gfx](https://www.ferzkopp.net/Software/SDL2_gfx/Docs/html/index.html)  
 
